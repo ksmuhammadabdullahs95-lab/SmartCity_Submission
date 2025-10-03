@@ -4,4 +4,5 @@ Description: "This project contains my setup files for the Smart City Hub theme,
 
 Instructions: "To run the system test: node system_test.js"
 
-Your GitHub repository link
+Your GitHub repository link:
+https://github.com/ksmuhammadabdullahs95-lab/SmartCity_Submission.git
